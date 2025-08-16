@@ -1,2 +1,2 @@
-# Visual-Studio-Template
+# Visual Studio Template - Console 
 Visual Studio Template
